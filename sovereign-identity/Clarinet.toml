@@ -1,0 +1,11 @@
+[project]
+name = "sovereign-identity"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.identity]
+path = "contracts/identity.clar"
+depends_on = []
